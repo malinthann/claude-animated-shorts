@@ -1,0 +1,29 @@
+# Secrets & local environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.development
+.env.test
+.env.production
+
+# Python & Node dependencies / caches
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated large media, audio stems, voice caches, and QA image dumps
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.npz
+projects/*/voice/cache/
+projects/*/out/stills/
+projects/*/out/qa/
+projects/*/out/qa_*/
